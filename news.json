@@ -11,6 +11,14 @@
   },
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4RlrB1Aj8kBAjrToOVuZZN0hvvq_G03785k_nQDcFLtWamZBvMnq6f6ifKH7zev-elFzMosPDCnJZ/pub?gid=513500614&single=true&output=csv"
  },
- "updated": "2026-12-13T23:52:23Z",
- "latest": 66
+ "updated": "2026-12-14T00:23:39Z",
+ "latest": 66,
+ "announce": {
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdiyPXOHGIRqajyVnP7Qxw_wAwZc2HOvmFrECVS8V4ERbo-DA/formResponse",
+  "fields": {
+   "text": "entry.1682988127",
+   "sig": "entry.234885174",
+   "time": "entry.1403814829"
+  }
+ }
 }
