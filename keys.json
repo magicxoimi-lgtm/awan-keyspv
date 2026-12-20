@@ -1,10 +1,11 @@
 {
  "v": 2,
- "updated": "2026-12-20T07:55:39Z",
+ "updated": "2026-12-20T08:04:01Z",
  "keys": [
   {
    "h": "9f025dabf06451290cd31f9939fe85f7a18056b3db2655cf6f91af364ef16cd0",
    "until": "2026-12-21T07:55:39Z"
   }
- ]
+ ],
+ "sig": "MEQCIHI+EGmM0majE2UparTDjARUgDCo30rhgACZwGW/3gbTAiBosEHHOvzCY1C7eomxEXq2xLfEDuq35LnjCN7WPvU0+Q=="
 }
