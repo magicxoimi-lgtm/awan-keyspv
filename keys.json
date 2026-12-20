@@ -1,10 +1,10 @@
 {
  "v": 2,
- "updated": "2026-12-20T18:51:11Z",
+ "updated": "2026-12-20T18:57:39Z",
  "keys": [
   {
    "h": "253525b08c020a9d7b1fd930f42c98761a7190d77b14e638d520fde6a453e36f",
-   "until": "2026-12-20T21:15:42Z",
+   "until": "2026-12-21T09:16:39Z",
    "phones": [
     "e3a5b92a535c4074998b93df90ce54afbe9282c35a8a7990ddbad5d1175bd123"
    ]
@@ -25,5 +25,5 @@
    ]
   }
  ],
- "sig": "MEYCIQCemkRoSXE3CEfAktHwBc4G3DcRP8bHDYUipKlQ9QyZGwIhAIOMMN0OHQWmZXLnlQbHNcSrmSXDgtL1jrWUvi2RrxIm"
+ "sig": "MEUCIQDgwm6P7ok7I1EV163zjAnV/2byrY+jo5Yxjr5qDL4+DAIgYijRbYahs07jokSEDKRK1cSyO4AeocRfyXZ8QSyMI30="
 }
