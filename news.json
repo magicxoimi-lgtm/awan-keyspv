@@ -11,8 +11,8 @@
   },
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4RlrB1Aj8kBAjrToOVuZZN0hvvq_G03785k_nQDcFLtWamZBvMnq6f6ifKH7zev-elFzMosPDCnJZ/pub?gid=513500614&single=true&output=csv"
  },
- "updated": "2026-12-21T03:56:32Z",
- "latest": 97,
+ "updated": "2026-12-21T05:45:39Z",
+ "latest": 98,
  "announce": {
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSdiyPXOHGIRqajyVnP7Qxw_wAwZc2HOvmFrECVS8V4ERbo-DA/formResponse",
   "fields": {
@@ -23,5 +23,5 @@
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR_wcVbgs61oM6GPbjyNansiLfaatg9sU_A0rz1Nl7KfwkWh7HiV4ctMruBrLYEJx4gQ4EdpoSXGmS8/pub?gid=1564526172&single=true&output=csv"
  },
  "announcer": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2zHVJdgyJhy1E+g/x8ge9m8zvhajTPcin2DQ0oGvwlQTVpcFxHd4jeiSNNp2ferKjxYMNrJlXcmilGwGfT4GFg==",
- "latestAt": 1797825392167
+ "latestAt": 1797831939574
 }
