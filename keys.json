@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": "2026-12-22T11:53:19Z",
+ "updated": "2026-12-22T12:17:47Z",
  "keys": [
   {
    "h": "064014492165c6518284531909c60abab62849abe2b85e56bc9515aee3470d79",
@@ -18,10 +18,10 @@
    "until": "2026-12-22T15:48:14Z"
   },
   {
-   "h": "3bb896b1e35a691f8680d1151b4ed59c5b98d5c5e0b781ee50c22e0d015f1256",
-   "until": "2026-12-22T11:58:02Z",
+   "h": "4b6c250a2373fffecdc4e39969e6fa4024dee1809af4e96ffdd9d8dba5d885d4",
+   "until": "2026-12-22T17:17:47Z",
    "phones": [
-    "458e20691ace278f522578a292fe2130fe040e6822c5896d286ee8e1ee46579f"
+    "fde1828792797314dae8905cf16487a40daf982baff6abc13491642d5e20314c"
    ]
   },
   {
@@ -32,13 +32,6 @@
    ]
   },
   {
-   "h": "d6bec574ffb3d7896fd84b55f964cfc6600eb00a6dac391ad18250b448224a98",
-   "until": "2026-12-22T12:09:00Z",
-   "phones": [
-    "9a72761ff2eece96364d1c4784c426840c0f02d103f1abe063de8c931300e090"
-   ]
-  },
-  {
    "h": "f3452d1650f0f6f74fbcb573e66ef872c108e595a8629554629933e4eb5b5388",
    "until": "2026-12-22T13:42:29Z",
    "phones": [
@@ -46,5 +39,5 @@
    ]
   }
  ],
- "sig": "MEUCIQDHfd4cN54IrtNrcddXcikN793Ozn0WxmhkQ6QuIu6VGQIgIcgX7WtQQIrb3JTU4dAFTiBtnKmPuRckt0zT9N6Litg="
+ "sig": "MEUCIQDXumt9Wt3jaHP2y3QUOa7s6RxZqJJh7h3l1lVqMwlG0wIgQNhaR+MkAKTFa07ArXLvqvXcWMSrJ1WSe6TrT2Xthc0="
 }
