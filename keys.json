@@ -1,12 +1,19 @@
 {
  "v": 2,
- "updated": "2026-12-22T12:25:24Z",
+ "updated": "2026-12-22T13:10:03Z",
  "keys": [
   {
    "h": "064014492165c6518284531909c60abab62849abe2b85e56bc9515aee3470d79",
    "until": "2026-12-22T14:15:49Z",
    "phones": [
     "168f74fe8b9e074cfa1f2e915f42ac1c1c2c533a4a27ea6e3fa37d4fe70f9ca5"
+   ]
+  },
+  {
+   "h": "21c66f1497efad958f03a5df77fd7a4f3b2dc74e3266e77a3935277f29413d53",
+   "until": "2026-12-22T17:10:03Z",
+   "phones": [
+    "fd251b300cafa422037d9307ea57baf631de8e259b13bf3af2a5906e03f34758"
    ]
   },
   {
@@ -46,5 +53,5 @@
    ]
   }
  ],
- "sig": "MEUCIQDGBMhugZxacvQevz5pPlqzeMkn+P0L4zv3dysr4Sdk7gIgCty8NSLt5EkndxST944eikx9RjTM5HJbfgDy7ZB+hkM="
+ "sig": "MEUCIQC8UKqjVO+4Kg+2cU2xg5YtIWYdyleY/TQjNNWpa9Db/QIgGE0InCDSv0UyUEOZT+do0imjnjIYSMZ6PNbcX7QHlto="
 }
