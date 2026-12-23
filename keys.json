@@ -1,26 +1,18 @@
 {
  "v": 2,
- "updated": "2026-12-23T05:50:16Z",
+ "updated": "2026-12-23T10:23:44Z",
  "keys": [
-  {
-   "h": "1f9ef31a040699a69401494052e7ccbe9329e4ecc8ba8e1670fc64d06dc2985e",
-   "until": "2026-12-23T06:48:06Z",
-   "phones": [
-    "b38560d625f3b367bda34197fd8f643d0ad4be122e41823e0d80ddedb274c689"
-   ]
-  },
   {
    "h": "22150477ef0a4407a29720c2a084de0f890b728ef8517d0c1bf61ce00e8e79a4",
    "until": "2026-12-23T11:53:19Z"
   },
   {
-   "h": "3ae09d3b82934ac1888187aeaa14410f379a4c71c2e13385b58c3a0a3de83f4b",
-   "until": "2026-12-23T09:50:16Z"
-  },
-  {
-   "h": "c7e0a79d863104ce0e6e989a2c7f2a31f64a768edc68720dac4f524d0c785918",
-   "until": "2026-12-23T10:00:36Z"
+   "h": "b3caa3b37a7c1b2ee046bbafc3d53eb59c6946625d6a84d7b02e42917541b9c1",
+   "until": "2026-12-23T12:53:44Z",
+   "phones": [
+    "289d698e52fb1a3203f05b452e330d21655d18f074754e0e3f46f8eac4dfcbaa"
+   ]
   }
  ],
- "sig": "MEUCIQD93fdez+Hh0Po518rFAJl/M7PbouFDjyS22zb6PTw6fgIgX9a9nj01xrur9S7mqwj4Y5kRWQ3GBHfM2wu2QRB/LOo="
+ "sig": "MEUCIQDROpSXi9x6DwPctpcAzy5HP6/WmfExmxEKCZ9cpyHc6QIgO86/YeMQf/daZCAN29bDuPm9d9GkBPgH0tWr8Z0I07k="
 }
