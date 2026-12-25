@@ -1,37 +1,22 @@
 {
  "v": 2,
- "updated": "2026-12-24T12:19:31Z",
+ "updated": "2026-12-25T05:26:34Z",
  "keys": [
   {
    "h": "1151a1a19d09d5100df83b19178cfc83aa74b5ddc786af1a9d3c59c1aacadf47",
    "until": "2026-12-25T11:06:25Z"
   },
   {
-   "h": "26c14937d69094cb9203ee5c7ac086fbcb82ddf7a536547f7c650cca274c8b24",
-   "until": "2026-12-24T13:18:05Z",
-   "phones": [
-    "12240f9e2aacb36058fae519fefd5bdc09d207fd301e7bdeffe3b791193468d8"
-   ]
-  },
-  {
    "h": "2888773149019a77fd24c737eb67c6bf95c0e700b41c39ca44d1969a6b4aefbc",
    "until": "2026-12-26T12:25:56Z"
   },
   {
-   "h": "6162674316f17dd4de6ef84eb74e36312734e217d9347456bdbc877b48148084",
-   "until": "2026-12-24T16:07:02Z"
-  },
-  {
-   "h": "683c8a321abc0e88def47fe49eb0d7b4ff819e7826e168efeb0e3ccb206f3058",
-   "until": "2026-12-24T13:12:56Z",
+   "h": "6c29b19c4eb2ad0910c89f9c15155ff44d5958d3d006b6768baf2f0f01e1a610",
+   "until": "2026-12-25T11:26:34Z",
    "phones": [
     "b38560d625f3b367bda34197fd8f643d0ad4be122e41823e0d80ddedb274c689"
    ]
-  },
-  {
-   "h": "8bc0a439c650fcf2f66da948b540a80fafaac43f40c04a1feeefe0dbea905672",
-   "until": "2026-12-24T13:59:36Z"
   }
  ],
- "sig": "MEQCIHhi5Xj/bnSYA76ep4iwfa2NRmuvANeq3l7aCZpzDU8oAiAIVuwHEcV1EWLsv+AG9ON8Ef8u1TaP5ddQu0uxujWKwA=="
+ "sig": "MEYCIQDPDFLN6ssLZhiJN4E9JLc8hEmeaojk7ek/Nw5kxnu4iwIhAJXswLuUvA2tpyofQ5tG72ScxcsEu+uQKEswqXZATJ+k"
 }

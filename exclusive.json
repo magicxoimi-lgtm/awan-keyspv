@@ -1,11 +1,6 @@
 {
  "v": 2,
- "updated": "2026-12-24T12:19:31Z",
- "keys": [
-  {
-   "h": "e77609b51d2700b695bc55137a67201db2284e9cfbd0b404af728d34b718b6fb",
-   "until": "2026-12-24T13:19:31Z"
-  }
- ],
- "sig": "MEUCIDHlGq2sc1xDSYvjigg+GWCsHYI5Sgs+hMiZ8Qpt7Xi9AiEA8fUpITxQP4O/DyTTZziapKnl1IAJRY5RNQc7X9LTJzs="
+ "updated": "2026-12-25T05:26:34Z",
+ "keys": [],
+ "sig": "MEQCIAv28kL7RosEiCHuT4+HHLY6yZpO8agcesmLl3NjvdMnAiAUq1jg9WEnHKKTd9tOVRFvzmDF4cnMug0EXhNSuaSqxA=="
 }
