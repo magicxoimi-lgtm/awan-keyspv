@@ -11,7 +11,7 @@
   },
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4RlrB1Aj8kBAjrToOVuZZN0hvvq_G03785k_nQDcFLtWamZBvMnq6f6ifKH7zev-elFzMosPDCnJZ/pub?gid=513500614&single=true&output=csv"
  },
- "updated": "2026-12-25T18:04:42Z",
+ "updated": "2026-12-25T18:06:09Z",
  "latest": 101,
  "announce": {
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSdiyPXOHGIRqajyVnP7Qxw_wAwZc2HOvmFrECVS8V4ERbo-DA/formResponse",
@@ -28,5 +28,12 @@
  "pending": {
   "build": 106,
   "apk": "SEtTMRyBRSQOc/E1Rb8f1WUzC1xUUd0PZpdwlqRAFgrPHEZF/z+wSDi/4BAjrVAqkm0s7BtbaF7C7SykpnsE7+TQhFM2mZkzeDtrIvpsOxDjDw5xB8U0m79X7SNlg8w7K0wW3QyzXCE4d0SJe4GXyEN8wQ4rS2OkqLeHc4gC3hI5bWvf+c+nHFt5gZ5Z3vy54k2xsOEZad0Mtu3TVOKhoFhumrNohRFKigCeKR8ZHxFdBEE2WEtOpl+3uF85WKe4Jtek7DVhioDYc0uVILCJcAhdiBZTAWiVGgumctOImPcwquWDwas0TwJgFCDjk3JfUmqjTa837g=="
+ },
+ "testApk": {
+  "build": 106,
+  "apk": "SEtTMRyBRSQOc/E1Rb8f1WUzC1xUUd0PZpdwlqRAFgrPHEZF/z+wSDi/4BAjrVAqkm0s7BtbaF7C7SykpnsE7+TQhFM2mZkzeDtrIvpsOxDjDw5xB8U0m79X7SNlg8w7K0wW3QyzXCE4d0SJe4GXyEN8wQ4rS2OkqLeHc4gC3hI5bWvf+c+nHFt5gZ5Z3vy54k2xsOEZad0Mtu3TVOKhoFhumrNohRFKigCeKR8ZHxFdBEE2WEtOpl+3uF85WKe4Jtek7DVhioDYc0uVILCJcAhdiBZTAWiVGgumctOImPcwquWDwas0TwJgFCDjk3JfUmqjTa837g==",
+  "phones": [
+   "9e4af304140fe6f7d320f23c2f2b70491b07930cd23ba6a91c8ecfb69663de3b"
+  ]
  }
 }
