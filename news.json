@@ -11,7 +11,7 @@
   },
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4RlrB1Aj8kBAjrToOVuZZN0hvvq_G03785k_nQDcFLtWamZBvMnq6f6ifKH7zev-elFzMosPDCnJZ/pub?gid=513500614&single=true&output=csv"
  },
- "updated": "2026-12-23T11:02:33Z",
+ "updated": "2026-12-25T08:55:30Z",
  "latest": 101,
  "announce": {
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSdiyPXOHGIRqajyVnP7Qxw_wAwZc2HOvmFrECVS8V4ERbo-DA/formResponse",
@@ -24,5 +24,9 @@
  },
  "announcer": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2zHVJdgyJhy1E+g/x8ge9m8zvhajTPcin2DQ0oGvwlQTVpcFxHd4jeiSNNp2ferKjxYMNrJlXcmilGwGfT4GFg==",
  "latestAt": 1798023753753,
- "apk": "SEtTMUlxQ8E702htjGGMLB0h2qvDt/2GklpmmgOiVDAWS4j4G5M9mxQUk+kX5+k8PPvhuMWpf7gE69zJOb05mRJ60rOX2vhIeE1g/BTswDMF+pjxrJvFAvJ5aTnqiOSvTdTjwzGgUAHIsKJkyE+OuwygAa1+lrh71xxIW+LgPzHL4PMLCwVqg6afdcfs3QRDaktGvBBLbKM1k7UH3rd+ufXraC/Ee1JISYcDL1u8HsU5130pb2vRFj5vZe9sGKo8mkFIGk82T3fYBN6A9ksYRDHfUC1TkXM1tO5VwI7nCB8mVrYfnPYwQW3G8Q3pJ8Jt8eIA6Y7BwA=="
+ "apk": "SEtTMUlxQ8E702htjGGMLB0h2qvDt/2GklpmmgOiVDAWS4j4G5M9mxQUk+kX5+k8PPvhuMWpf7gE69zJOb05mRJ60rOX2vhIeE1g/BTswDMF+pjxrJvFAvJ5aTnqiOSvTdTjwzGgUAHIsKJkyE+OuwygAa1+lrh71xxIW+LgPzHL4PMLCwVqg6afdcfs3QRDaktGvBBLbKM1k7UH3rd+ufXraC/Ee1JISYcDL1u8HsU5130pb2vRFj5vZe9sGKo8mkFIGk82T3fYBN6A9ksYRDHfUC1TkXM1tO5VwI7nCB8mVrYfnPYwQW3G8Q3pJ8Jt8eIA6Y7BwA==",
+ "pending": {
+  "build": 103,
+  "apk": "SEtTMYMOxFYVf726AWgZvfv6PeIBUF97H0tBU6biqHxmNy7Tm935pelZEwcHZoFP3GMmvKfeFwxp3p1xkzktyYVcnJPD2fgUuabFIySVO96rv1FY2eq1KJw0e/28jMmotK/bIOO06o2ayQOaIsI43bOFRJFAFSPGLdvatmgyMiiWwn5QPiLjKSDpfmbo1UBHbqSffdpxxnrCY/tGC2piyT6ejFlSwXuaveUJroC4/3bzP376d35bCNkVNftKSrcSrEH63tWLU9d57tVXVhqPHFGQbL4dQRu7A6xE6D1NoibJ2vcuvBVi7ie9G8edIYp6KxTF5CaO"
+ }
 }
