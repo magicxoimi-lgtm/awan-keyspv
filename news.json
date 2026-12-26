@@ -11,8 +11,8 @@
   },
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4RlrB1Aj8kBAjrToOVuZZN0hvvq_G03785k_nQDcFLtWamZBvMnq6f6ifKH7zev-elFzMosPDCnJZ/pub?gid=513500614&single=true&output=csv"
  },
- "updated": "2026-12-26T01:54:20Z",
- "latest": 101,
+ "updated": "2026-12-26T02:55:36Z",
+ "latest": 107,
  "announce": {
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSdiyPXOHGIRqajyVnP7Qxw_wAwZc2HOvmFrECVS8V4ERbo-DA/formResponse",
   "fields": {
@@ -23,17 +23,6 @@
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR_wcVbgs61oM6GPbjyNansiLfaatg9sU_A0rz1Nl7KfwkWh7HiV4ctMruBrLYEJx4gQ4EdpoSXGmS8/pub?gid=1564526172&single=true&output=csv"
  },
  "announcer": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2zHVJdgyJhy1E+g/x8ge9m8zvhajTPcin2DQ0oGvwlQTVpcFxHd4jeiSNNp2ferKjxYMNrJlXcmilGwGfT4GFg==",
- "latestAt": 1798023753753,
- "apk": "SEtTMUlxQ8E702htjGGMLB0h2qvDt/2GklpmmgOiVDAWS4j4G5M9mxQUk+kX5+k8PPvhuMWpf7gE69zJOb05mRJ60rOX2vhIeE1g/BTswDMF+pjxrJvFAvJ5aTnqiOSvTdTjwzGgUAHIsKJkyE+OuwygAa1+lrh71xxIW+LgPzHL4PMLCwVqg6afdcfs3QRDaktGvBBLbKM1k7UH3rd+ufXraC/Ee1JISYcDL1u8HsU5130pb2vRFj5vZe9sGKo8mkFIGk82T3fYBN6A9ksYRDHfUC1TkXM1tO5VwI7nCB8mVrYfnPYwQW3G8Q3pJ8Jt8eIA6Y7BwA==",
- "pending": {
-  "build": 107,
-  "apk": "SEtTMd9UBrUpFnIlGNZRj1yprFI8g6nQK/EiYg+JES7lBcT+RAsTPnQsax8vXmcHNScqwY+wQ68EPM4Uz1rZlKMgM0adEWqGPdN0nwvNsqZq7dc4c31s8Ig6Y6TQkJx+n8tOyWD2+pUSxko1gXqAAQL/O5VHTsTan2b8aM9qvb96jBzn26RwXOlNKk7EiKhw9oIiO5Pc2vjCAUxfrJVqjUco1Tx3B9/FpfVOtwW9PBgabv1+TSbrPrh3H1B2HrLHgG2g3YAPE/1qf/Br9ukY/uud00ZGVwywluGxRbjhfgUMfc8JViI3nU+Rdol7m2zTCOoDckAFrg=="
- },
- "testApk": {
-  "build": 107,
-  "apk": "SEtTMd9UBrUpFnIlGNZRj1yprFI8g6nQK/EiYg+JES7lBcT+RAsTPnQsax8vXmcHNScqwY+wQ68EPM4Uz1rZlKMgM0adEWqGPdN0nwvNsqZq7dc4c31s8Ig6Y6TQkJx+n8tOyWD2+pUSxko1gXqAAQL/O5VHTsTan2b8aM9qvb96jBzn26RwXOlNKk7EiKhw9oIiO5Pc2vjCAUxfrJVqjUco1Tx3B9/FpfVOtwW9PBgabv1+TSbrPrh3H1B2HrLHgG2g3YAPE/1qf/Br9ukY/uud00ZGVwywluGxRbjhfgUMfc8JViI3nU+Rdol7m2zTCOoDckAFrg==",
-  "phones": [
-   "9e4af304140fe6f7d320f23c2f2b70491b07930cd23ba6a91c8ecfb69663de3b"
-  ]
- }
+ "latestAt": 1798253736067,
+ "apk": "SEtTMd9UBrUpFnIlGNZRj1yprFI8g6nQK/EiYg+JES7lBcT+RAsTPnQsax8vXmcHNScqwY+wQ68EPM4Uz1rZlKMgM0adEWqGPdN0nwvNsqZq7dc4c31s8Ig6Y6TQkJx+n8tOyWD2+pUSxko1gXqAAQL/O5VHTsTan2b8aM9qvb96jBzn26RwXOlNKk7EiKhw9oIiO5Pc2vjCAUxfrJVqjUco1Tx3B9/FpfVOtwW9PBgabv1+TSbrPrh3H1B2HrLHgG2g3YAPE/1qf/Br9ukY/uud00ZGVwywluGxRbjhfgUMfc8JViI3nU+Rdol7m2zTCOoDckAFrg=="
 }
