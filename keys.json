@@ -1,21 +1,10 @@
 {
  "v": 2,
- "updated": "2026-12-28T19:43:25Z",
+ "updated": "2026-12-29T15:36:59Z",
  "keys": [
   {
-   "h": "2d5e867c02703662fdad261596e8f3453316e470eb2b826bcfa9081401608a83",
-   "until": "2026-12-29T02:42:45Z",
-   "phones": [
-    "bc7c87c1f1f21a6156ab4a1be3388a5b3104e0fbf12a0df0d93310b154d26639"
-   ]
-  },
-  {
-   "h": "87eccbbd2515fd23e5b1c1eea89b26a9c911b2b93fca6b396b0a46af71d61825",
-   "until": "2026-12-29T05:12:21Z"
-  },
-  {
-   "h": "b572702255806e2b7bbca3c7e40aabeaa35e24600440e9e4a3440173ec66f7b6",
-   "until": "2026-12-29T13:06:22Z"
+   "h": "bebc8d934f9ee2c702dff4994b6abeb81e8e2bbe638b0b647995bf7d6d763525",
+   "until": "2026-12-30T05:36:59Z"
   },
   {
    "h": "cb05889913a2ae0bdc6e9e698533ad21f26ef35ef277ee19d1d2ec069b123224",
@@ -29,5 +18,5 @@
    "until": "2026-12-30T16:25:22Z"
   }
  ],
- "sig": "MEYCIQCZNaj0dAYXGLYV+MWtJpl5yd+UrP7LL1ELnDnforQFfAIhAMzFXMqC2WgatRIRQutH2l175qnwdBG12Yv6pxjbAiNl"
+ "sig": "MEYCIQC4NNdg84YrjDXcsRVQHEepSLHKzt5iRYQ2I9XMnE+KlgIhAJF3Zi0sM9BYnGz6SUDB9difu3oi9nbnN/9xsZD4gddS"
 }
